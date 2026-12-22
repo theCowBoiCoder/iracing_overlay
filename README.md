@@ -57,6 +57,8 @@ IRACING_PASSWORD=...
 
 `IRACING_AUTH_MODE=pw-limited` is accepted as an alias.
 
+iRacing allows only 24 logins an hour, shared by every app that uses the same client ID. If a login is rejected, the overlay waits an hour before trying again. After correcting `.env`, restart the overlay to try straight away.
+
 Do not expose this app publicly without a reverse proxy and access control. Your OBS overlay URL can stay private on your LAN or behind a VPN.
 
 ## Docker
